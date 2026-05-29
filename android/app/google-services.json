@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407008400071",
+    "project_id": "fashionstore-fea32",
+    "storage_bucket": "fashionstore-fea32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407008400071:android:f67d8191215767fc9ce4e2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6RnQUS3p1UFURhGSZMDFbt6N2RdMrbiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
